@@ -1,0 +1,9 @@
+cryptography==51.0.1
+numpy==1.26.4
+pandas==2.2.3
+plotly==7.2.0
+pymysql==1.2.4
+pypdf==7.3.1
+spacy==3.8.7
+streamlit==1.50.0
+pyarrow==21.0.0
