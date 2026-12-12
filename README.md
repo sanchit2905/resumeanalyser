@@ -99,8 +99,6 @@ Run locally with trusted documents. Use synthetic data for demonstrations. The a
 
 ## Author
 
-Sanchit Narang · Portfolio version
+Sanchit Narang ·
 
 B.Tech - Artificial Intelligence & Machine Learning
-
-Original project credit — [Ayesha Khurana, ResumeAnalyser](https://github.com/ayeshakhurana/ResumeAnalyser/tree/8370d169576e2081dec1eec216cf18bc09ee4e8d). This version retains the course catalogue and illustration, updates PDF parsing and scoring, and makes storage optional.
